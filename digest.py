@@ -86,10 +86,15 @@ EMAIL_HTML_TEMPLATE = '''<!DOCTYPE html>
 
 class DailyDigest:
     def __init__(self):
-        self.config = self._load_config()
-        self.readwise_token = self.config.get("readwise_token")
-        self.anthropic_api_key = self.config.get("anthropic_api_key")
-        self.email_config = self.config.get("email", {})
+        self.readwise_token = "YOUR_READWISE_TOKEN"
+        self.anthropic_api_key = "YOUR_ANTHROPIC_API_KEY"
+        self.email_config = {
+            "smtp_server": "smtp.gmail.com",
+            "smtp_port": 587,
+            "sender_email": "YOUR_SENDER_EMAIL",
+            "sender_password": "YOUR_GMAIL_APP_PASSWORD",
+            "recipient_email": "YOUR_RECIPIENT_EMAIL",
+        }
 
         ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
 
