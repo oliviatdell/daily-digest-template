@@ -1,18 +1,18 @@
 {
-  "_instructions": "Fill in each section with your specific areas of interest. The digest will scan every article for relevance to these entities and include a dedicated 'Relevance' section when matches are found. Delete any categories you don't need. Add as many entries as you like.",
+  "_instructions": "Configured for VC & startup ecosystem intelligence. Tracks major investors, funds, newsletters, and market signals across venture capital, corporate VC, sovereign wealth, and emerging tech.",
 
-  "digest_name": "My Daily Digest",
+  "digest_name": "VC & Tech Intelligence Daily",
   "author_name": "Your Name",
-  "focus_description": "Brief description of your focus (e.g., 'Early-stage investor in climate tech and advanced manufacturing')",
+  "focus_description": "Tracking venture capital activity, startup fundraising, investor moves, emerging technology trends, and market signals across the global startup ecosystem",
 
   "portfolio_companies": [
     {
-      "_note": "Copy this object for each company. 'keywords' are terms that signal relevance in an article.",
+      "_note": "Add your own portfolio companies here. Copy this block for each company.",
       "name": "Company Name",
       "description": "One-sentence description of what they do",
       "website": "company.com",
       "contact_email": "founder@company.com",
-      "keywords": ["keyword1", "keyword2", "relevant technology", "market they serve"],
+      "keywords": ["company name", "relevant technology", "market they serve"],
       "competitors": ["competitor1", "competitor2"],
       "stage": "Seed / Series A / etc."
     }
@@ -20,67 +20,361 @@
 
   "geographies": [
     {
-      "name": "Southeast Asia",
-      "keywords": ["Vietnam", "Indonesia", "Philippines", "Thailand", "ASEAN", "Southeast Asia"],
-      "why_relevant": "Explain why this geography matters to you"
+      "name": "United States — Silicon Valley & NYC",
+      "keywords": ["Silicon Valley", "Bay Area", "San Francisco", "New York", "Manhattan", "Wall Street", "Menlo Park", "Palo Alto"],
+      "why_relevant": "Core VC hub — where most major fund activity, IPOs, and fundraising announcements originate"
     },
     {
-      "name": "US Midwest",
-      "keywords": ["Ohio", "Michigan", "Indiana", "Illinois", "Great Lakes", "Rust Belt", "reshoring"],
-      "why_relevant": "Explain why this geography matters to you"
+      "name": "Middle East — Gulf States",
+      "keywords": ["Saudi Arabia", "UAE", "Abu Dhabi", "Dubai", "Qatar", "Kuwait", "Bahrain", "MENA", "Gulf", "PIF", "Mubadala", "ADIA", "QIA"],
+      "why_relevant": "Sovereign wealth funds from Gulf states are major global LP and direct investors — key signals on capital flows"
+    },
+    {
+      "name": "Asia — Singapore, China, India",
+      "keywords": ["Singapore", "GIC", "Temasek", "India", "China", "Southeast Asia", "APAC", "SoftBank", "Tokyo"],
+      "why_relevant": "Major sovereign LPs, growth markets, and competing VC ecosystems worth tracking"
+    },
+    {
+      "name": "Europe & Scandinavia",
+      "keywords": ["London", "Berlin", "Stockholm", "Norway", "NBIM", "European startup", "EU tech policy", "Oxford", "Cambridge"],
+      "why_relevant": "Norway sovereign fund (NBIM) is world's largest; European VC ecosystem growing; EU regulation impacts global tech"
     }
   ],
 
   "people": [
     {
-      "name": "Person Name",
-      "role": "Their role or why they matter",
-      "keywords": ["their name", "their company", "their fund"],
-      "why_relevant": "Why you track this person"
+      "name": "Bill Gurley",
+      "role": "General Partner, Benchmark Capital",
+      "keywords": ["Bill Gurley", "bgurley", "Benchmark Capital", "Benchmark VC"],
+      "why_relevant": "Named investor to track; legendary early-stage investor known for Uber, Stitch Fix, Zillow, OpenTable"
+    },
+    {
+      "name": "Marc Andreessen",
+      "role": "Co-founder & General Partner, a16z",
+      "keywords": ["Marc Andreessen", "pmarca", "Andreessen Horowitz", "a16z"],
+      "why_relevant": "Co-founder of a16z, largest VC fund raise in history ($15B Jan 2026); influential voice on tech and policy"
+    },
+    {
+      "name": "Ben Horowitz",
+      "role": "Co-founder & General Partner, a16z",
+      "keywords": ["Ben Horowitz", "bhorowitz", "Andreessen Horowitz", "a16z"],
+      "why_relevant": "Co-founder of a16z; key decision-maker on enterprise and culture-focused investments"
+    },
+    {
+      "name": "Chris Dixon",
+      "role": "General Partner, a16z (crypto/web3 lead)",
+      "keywords": ["Chris Dixon", "cdixon", "a16z crypto", "web3 fund"],
+      "why_relevant": "Leads a16z crypto, one of the largest dedicated crypto investment vehicles"
+    },
+    {
+      "name": "Katherine Boyle",
+      "role": "General Partner, a16z (American Dynamism)",
+      "keywords": ["Katherine Boyle", "a16z American Dynamism", "defense tech VC"],
+      "why_relevant": "Leads a16z's American Dynamism fund — defense, aerospace, industrial tech; major theme in current VC cycle"
+    },
+    {
+      "name": "Roelof Botha",
+      "role": "Senior Steward, Sequoia Capital",
+      "keywords": ["Roelof Botha", "Sequoia Capital", "Sequoia"],
+      "why_relevant": "Head of Sequoia Capital US/Europe; decisions on major investments and firm direction"
+    },
+    {
+      "name": "Josh Kushner",
+      "role": "Founder & Managing Partner, Thrive Capital",
+      "keywords": ["Josh Kushner", "Thrive Capital", "Thrive VC"],
+      "why_relevant": "Named investor to track; Thrive has major positions in OpenAI and other leading AI companies"
+    },
+    {
+      "name": "Peter Thiel",
+      "role": "Co-founder, Founders Fund & Palantir",
+      "keywords": ["Peter Thiel", "Founders Fund", "Palantir", "peterthiel"],
+      "why_relevant": "Influential contrarian investor; Founders Fund bets on hard science, defense, and crypto"
+    },
+    {
+      "name": "Garry Tan",
+      "role": "President & CEO, Y Combinator",
+      "keywords": ["Garry Tan", "Y Combinator", "YC", "garrytan"],
+      "why_relevant": "Runs YC, the world's most influential startup accelerator; policy voice in Washington"
+    },
+    {
+      "name": "Sam Altman",
+      "role": "CEO, OpenAI; former YC President",
+      "keywords": ["Sam Altman", "OpenAI", "sama"],
+      "why_relevant": "Most influential figure in AI; OpenAI deal flow and announcements move the entire AI ecosystem"
+    },
+    {
+      "name": "Elad Gil",
+      "role": "Solo venture capitalist & operator",
+      "keywords": ["Elad Gil", "eladgil", "Color Genomics"],
+      "why_relevant": "High-signal solo GP; has invested in Stripe, Airbnb, Coinbase, OpenAI at early stages"
+    },
+    {
+      "name": "Naval Ravikant",
+      "role": "Co-founder, AngelList; independent investor",
+      "keywords": ["Naval Ravikant", "Naval", "AngelList", "navalmanack"],
+      "why_relevant": "Early-stage signal source; AngelList platform data reflects startup fundraising trends"
+    },
+    {
+      "name": "Fred Wilson",
+      "role": "Co-founder, Union Square Ventures",
+      "keywords": ["Fred Wilson", "Union Square Ventures", "USV", "avc.com"],
+      "why_relevant": "USV thesis on networks and protocols; early Twitter, Tumblr, Zcash investor; thoughtful macro views"
+    },
+    {
+      "name": "Hemant Taneja",
+      "role": "Managing Director, General Catalyst",
+      "keywords": ["Hemant Taneja", "General Catalyst", "GC ventures"],
+      "why_relevant": "Leads General Catalyst, a major growth fund with health and AI focus"
+    },
+    {
+      "name": "Philippe Laffont",
+      "role": "Founder, Coatue Management",
+      "keywords": ["Philippe Laffont", "Coatue Management", "Coatue"],
+      "why_relevant": "Coatue is a major crossover fund — movements signal institutional sentiment on tech"
+    },
+    {
+      "name": "Masayoshi Son",
+      "role": "Founder & CEO, SoftBank; Vision Fund",
+      "keywords": ["Masayoshi Son", "Masa Son", "SoftBank", "Vision Fund", "SoftBank Vision Fund"],
+      "why_relevant": "SoftBank Vision Fund deploys billions at a time; major signal on late-stage valuations and AI bets"
+    },
+    {
+      "name": "Yasir Al-Rumayyan",
+      "role": "Governor, Saudi Arabia Public Investment Fund (PIF)",
+      "keywords": ["Yasir Al-Rumayyan", "Saudi PIF", "Public Investment Fund", "Saudi Arabia investment"],
+      "why_relevant": "Governor of Saudi PIF, a $700B+ sovereign fund actively investing in tech, AI, and sports globally"
+    },
+    {
+      "name": "Keith Rabois",
+      "role": "General Partner, Founders Fund / Khosla Ventures",
+      "keywords": ["Keith Rabois", "Founders Fund", "Khosla Ventures", "keithrabois"],
+      "why_relevant": "High-conviction early-stage bets; strong public views on startups and markets"
+    },
+    {
+      "name": "Paul Graham",
+      "role": "Co-founder, Y Combinator (emeritus)",
+      "keywords": ["Paul Graham", "paulg", "Y Combinator essay", "pg"],
+      "why_relevant": "Formative thinker on startups; essays and posts have outsized influence on founder thinking"
+    },
+    {
+      "name": "Cathie Wood",
+      "role": "Founder & CEO, ARK Invest",
+      "keywords": ["Cathie Wood", "ARK Invest", "ARK Investment", "ARKK"],
+      "why_relevant": "Named newsletter source (ARK Invest); disruptive innovation thesis drives major public market signals"
+    },
+    {
+      "name": "Josh Wolfe",
+      "role": "Co-founder, Lux Capital",
+      "keywords": ["Josh Wolfe", "Lux Capital", "luxcapital"],
+      "why_relevant": "Deep tech and frontier science investor; Lux backs nuclear, biotech, defense, robotics"
+    },
+    {
+      "name": "Brad Feld",
+      "role": "Co-founder, Foundry Group / Techstars",
+      "keywords": ["Brad Feld", "Foundry Group", "Techstars", "bfeld"],
+      "why_relevant": "Influential LP and VC; Techstars is a major global accelerator network"
     }
   ],
 
   "industries_sectors": [
     {
-      "name": "Advanced Manufacturing",
-      "keywords": ["reshoring", "onshoring", "factory automation", "industrial robotics", "CNC", "additive manufacturing", "3D printing", "precision machining"],
-      "why_relevant": "Core investment thesis area"
+      "name": "Venture Capital & Private Markets",
+      "keywords": ["venture capital", "VC fund", "fundraising round", "Series A", "Series B", "Series C", "seed round", "pre-seed", "bridge round", "valuation", "unicorn", "decacorn", "cap table", "term sheet", "lead investor", "LP", "limited partner", "GP", "general partner", "carried interest", "fund close", "dry powder"],
+      "why_relevant": "Core tracking category — every VC deal, fund close, and market signal"
     },
     {
-      "name": "Defense Technology",
-      "keywords": ["DoD", "DARPA", "defense procurement", "dual-use", "ITAR", "national security", "Pentagon budget", "defense contractor"],
-      "why_relevant": "Portfolio exposure in defense-adjacent companies"
+      "name": "Artificial Intelligence & Machine Learning",
+      "keywords": ["AI", "artificial intelligence", "large language model", "LLM", "foundation model", "GPT", "Claude", "Gemini", "generative AI", "AI agent", "inference", "AI startup", "machine learning", "deep learning", "neural network", "AI infrastructure", "AI safety", "OpenAI", "Anthropic", "Mistral", "xAI"],
+      "why_relevant": "Dominant investment theme — AI accounted for 77% of Q4 2025 VC funding"
+    },
+    {
+      "name": "Crypto & Web3",
+      "keywords": ["crypto", "cryptocurrency", "Bitcoin", "Ethereum", "blockchain", "DeFi", "NFT", "Web3", "stablecoin", "token", "Layer 2", "Solana", "Coinbase", "Binance", "crypto fund", "on-chain", "digital assets"],
+      "why_relevant": "Named newsletters (Milk Road) and investors (a16z crypto, Paradigm, Founders Fund) deeply focused here"
+    },
+    {
+      "name": "Fintech & Financial Services",
+      "keywords": ["fintech", "neobank", "payments", "embedded finance", "insurance tech", "insurtech", "wealthtech", "regtech", "BNPL", "Stripe", "Plaid", "Robinhood", "Chime", "financial inclusion", "banking as a service", "BaaS"],
+      "why_relevant": "Major VC vertical; Preqin and Milk Road track adjacent capital markets activity"
+    },
+    {
+      "name": "IPOs, Exits & M&A",
+      "keywords": ["IPO", "initial public offering", "S-1", "direct listing", "SPAC", "acquisition", "merger", "M&A", "exit", "secondary sale", "buyout", "going public", "valuation haircut", "down round", "restructuring", "strategic acquisition"],
+      "why_relevant": "Core market signals — IPOs and exits define fund returns and market sentiment"
+    },
+    {
+      "name": "Defense & Dual-Use Technology",
+      "keywords": ["defense tech", "dual-use", "Anduril", "Palantir", "DoD", "DARPA", "Pentagon", "national security", "defense startup", "defense contractor", "autonomous weapons", "drones", "ITAR", "SpaceX", "American Dynamism"],
+      "why_relevant": "a16z American Dynamism fund; Founders Fund; growing VC sector with Anduril, Palantir as marquee cos"
+    },
+    {
+      "name": "Climate Tech & Sustainability",
+      "keywords": ["climate tech", "cleantech", "Regeneration.vc", "carbon capture", "renewable energy", "clean energy", "sustainability", "net zero", "ESG", "impact investing", "green hydrogen", "energy transition", "climate fund", "biodiversity", "circular economy"],
+      "why_relevant": "Named firm (Regeneration.vc) and growing VC vertical; sovereign wealth increasingly mandate ESG"
+    },
+    {
+      "name": "Biotech, Health & Life Sciences",
+      "keywords": ["biotech", "life sciences", "drug discovery", "clinical trial", "FDA approval", "genomics", "longevity", "health tech", "digital health", "GLP-1", "CRISPR", "mRNA", "pharma startup", "Series A biotech", "precision medicine"],
+      "why_relevant": "Major VC sector; GV and Arch Venture are biotech-focused; sovereign wealth funds invest heavily here"
+    },
+    {
+      "name": "Alternative Assets & Private Equity",
+      "keywords": ["private equity", "PE fund", "Preqin", "alternative assets", "hedge fund", "family office", "endowment", "pension fund", "fund of funds", "secondary market", "co-investment", "carry", "ILPA", "institutional investor", "real assets", "private credit"],
+      "why_relevant": "Preqin First Close is a named newsletter source; tracks LP/GP activity and fund performance"
+    },
+    {
+      "name": "Consumer Tech & Creator Economy",
+      "keywords": ["consumer app", "social media", "creator economy", "TikTok", "Instagram", "creator fund", "newsletter", "Substack", "podcast", "influencer", "platform", "attention economy", "user acquisition", "DAU", "MAU"],
+      "why_relevant": "Named newsletters (Garbage Day, Embedded, The Future Party) deeply cover this space"
     }
   ],
 
   "themes": [
     {
-      "name": "Deglobalization",
-      "keywords": ["supply chain", "decoupling", "friend-shoring", "tariff", "trade war", "domestic production", "made in USA"],
-      "why_relevant": "Macro thesis underlying multiple investments"
+      "name": "Sovereign Wealth Fund Activity",
+      "keywords": ["sovereign wealth fund", "SWF", "PIF", "Saudi PIF", "Mubadala", "ADIA", "Abu Dhabi Investment Authority", "GIC", "Temasek", "NBIM", "Norway Government Pension Fund", "QIA", "Qatar Investment Authority", "KIA", "Kuwait Investment Authority", "CPPIB", "Canada Pension", "CalPERS", "sovereign fund deal"],
+      "why_relevant": "Sovereign wealth funds deploy hundreds of billions — their moves signal macro capital allocation trends and validate sectors"
     },
     {
-      "name": "AI Infrastructure",
-      "keywords": ["GPU", "data center", "inference", "training compute", "NVIDIA", "AI hardware", "cloud infrastructure"],
-      "why_relevant": "Crosscutting theme affecting multiple portfolio companies"
+      "name": "Corporate Venture Capital",
+      "keywords": ["corporate VC", "CVC", "GV", "Google Ventures", "Intel Capital", "Salesforce Ventures", "Microsoft M12", "M12", "Samsung Next", "Qualcomm Ventures", "Comcast Ventures", "Cisco Investments", "NVIDIA investment", "Amazon Alexa Fund", "corporate venture", "strategic investment"],
+      "why_relevant": "Corporate VCs signal what incumbent tech giants see as strategic — major leading indicator"
+    },
+    {
+      "name": "AI Investment Wave",
+      "keywords": ["AI funding", "AI startup funding", "AI unicorn", "AI valuation", "OpenAI funding", "Anthropic funding", "AI infrastructure investment", "LLM startup", "AI arms race", "foundation model funding", "AI chip investment"],
+      "why_relevant": "AI dominated 77% of late 2025 VC funding; tracking where the money flows within AI"
+    },
+    {
+      "name": "Fund Closes & LP Dynamics",
+      "keywords": ["fund close", "first close", "final close", "fund raise", "LP commitment", "oversubscribed", "fund vintage", "dry powder", "deployment pace", "emerging manager", "fund II", "fund III", "micro VC", "nano VC"],
+      "why_relevant": "Fund closes predict investment activity 12-24 months out; LP dynamics reveal institutional risk appetite"
+    },
+    {
+      "name": "Market Corrections & Down Rounds",
+      "keywords": ["down round", "valuation cut", "flat round", "layoffs", "burn rate", "runway", "bridge financing", "restructuring", "acquihire", "zombie unicorn", "markdowns", "write-down", "portfolio triage"],
+      "why_relevant": "Counter-signal tracking — market stress reveals which companies and funds are under pressure"
+    },
+    {
+      "name": "Emerging Technologies to Watch",
+      "keywords": ["Exploding Topics", "emerging technology", "breakout startup", "new category", "technology trend", "early adopter", "pre-mainstream", "trend signal", "inflection point", "10x better", "new market"],
+      "why_relevant": "Named newsletter (Exploding Topics) specifically surfaces pre-mainstream trends; valuable for early thesis formation"
+    },
+    {
+      "name": "Tech Policy, Regulation & Antitrust",
+      "keywords": ["antitrust", "FTC", "SEC", "CFIUS", "tech regulation", "AI regulation", "EU AI Act", "Big Tech scrutiny", "data privacy", "GDPR", "congressional hearing", "DOJ investigation", "regulatory risk"],
+      "why_relevant": "Regulatory moves directly affect startup valuations, M&A viability, and which markets VCs can access"
     }
   ],
 
+  "tracked_firms": {
+    "_note": "This section documents all VC firms and investors being tracked. These names also appear as keywords in the people and industries_sectors sections above.",
+
+    "tier1_vc": [
+      {"name": "Andreessen Horowitz (a16z)", "website": "a16z.com", "keywords": ["a16z", "Andreessen Horowitz", "a16z crypto", "a16z bio", "American Dynamism fund"]},
+      {"name": "Sequoia Capital", "website": "sequoiacap.com", "keywords": ["Sequoia Capital", "Sequoia", "Sequoia fund"]},
+      {"name": "Benchmark", "website": "benchmark.com", "keywords": ["Benchmark Capital", "Benchmark VC"]},
+      {"name": "Y Combinator", "website": "ycombinator.com", "keywords": ["Y Combinator", "YC", "YC batch", "YC Demo Day"]},
+      {"name": "Accel", "website": "accel.com", "keywords": ["Accel Partners", "Accel VC"]},
+      {"name": "Greylock", "website": "greylock.com", "keywords": ["Greylock Partners", "Greylock VC"]},
+      {"name": "Kleiner Perkins", "website": "kleinerperkins.com", "keywords": ["Kleiner Perkins", "KPCB"]},
+      {"name": "Bessemer Venture Partners", "website": "bvp.com", "keywords": ["Bessemer Venture Partners", "BVP"]},
+      {"name": "First Round Capital", "website": "firstround.com", "keywords": ["First Round Capital", "First Round VC"]},
+      {"name": "Founders Fund", "website": "foundersfund.com", "keywords": ["Founders Fund", "Peter Thiel fund"]},
+      {"name": "General Catalyst", "website": "generalcatalyst.com", "keywords": ["General Catalyst", "GC fund"]},
+      {"name": "Lightspeed Venture Partners", "website": "lsvp.com", "keywords": ["Lightspeed Venture", "Lightspeed VC", "LSVP"]},
+      {"name": "NEA", "website": "nea.com", "keywords": ["NEA", "New Enterprise Associates"]},
+      {"name": "IVP", "website": "ivp.com", "keywords": ["IVP", "Institutional Venture Partners"]},
+      {"name": "Insight Partners", "website": "insightpartners.com", "keywords": ["Insight Partners", "Insight Venture"]},
+      {"name": "Lux Capital", "website": "luxcapital.com", "keywords": ["Lux Capital", "Josh Wolfe fund"]},
+      {"name": "Union Square Ventures", "website": "usv.com", "keywords": ["Union Square Ventures", "USV"]},
+      {"name": "Foundry Group", "website": "foundrygroup.com", "keywords": ["Foundry Group", "Brad Feld fund"]},
+      {"name": "Thrive Capital", "website": "thrivecap.com", "keywords": ["Thrive Capital", "Josh Kushner fund"]},
+      {"name": "House of Ventures", "website": "houseofventures.com", "keywords": ["House of Ventures"]},
+      {"name": "Regeneration.vc", "website": "regeneration.vc", "keywords": ["Regeneration.vc", "Regeneration VC", "regeneration venture capital"]}
+    ],
+
+    "growth_crossover": [
+      {"name": "Tiger Global Management", "website": "tigerglobal.com", "keywords": ["Tiger Global", "Tiger Global fund"]},
+      {"name": "Coatue Management", "website": "coatue.com", "keywords": ["Coatue", "Philippe Laffont fund"]},
+      {"name": "D1 Capital Partners", "website": "d1capital.com", "keywords": ["D1 Capital", "Dan Sundheim fund"]},
+      {"name": "Silver Lake", "website": "silverlake.com", "keywords": ["Silver Lake", "Silver Lake Partners"]},
+      {"name": "SoftBank Vision Fund", "website": "softbank.com", "keywords": ["SoftBank Vision Fund", "Vision Fund", "SoftBank investment"]},
+      {"name": "DST Global", "website": "dst.global", "keywords": ["DST Global", "Yuri Milner fund"]}
+    ],
+
+    "corporate_vc": [
+      {"name": "GV (Google Ventures)", "website": "gv.com", "keywords": ["GV", "Google Ventures", "Alphabet investment"]},
+      {"name": "Intel Capital", "website": "intelcapital.com", "keywords": ["Intel Capital"]},
+      {"name": "Salesforce Ventures", "website": "salesforce.com/ventures", "keywords": ["Salesforce Ventures"]},
+      {"name": "Microsoft M12", "website": "m12.vc", "keywords": ["M12", "Microsoft M12", "Microsoft Ventures"]},
+      {"name": "Samsung Next", "website": "samsungnext.com", "keywords": ["Samsung Next", "Samsung Ventures"]},
+      {"name": "Qualcomm Ventures", "website": "qualcommventures.com", "keywords": ["Qualcomm Ventures"]},
+      {"name": "Comcast Ventures", "website": "comcastventures.com", "keywords": ["Comcast Ventures", "NBCUniversal investment"]},
+      {"name": "Cisco Investments", "website": "cisco.com/investments", "keywords": ["Cisco Investments"]},
+      {"name": "Databricks Ventures", "website": "databricks.com", "keywords": ["Databricks Ventures"]},
+      {"name": "NVIDIA", "website": "nvidia.com", "keywords": ["NVIDIA investment", "NVIDIA GPU Ventures", "NVIDIA startup"]}
+    ],
+
+    "sovereign_wealth_funds": [
+      {"name": "Saudi Arabia PIF (Public Investment Fund)", "website": "pif.gov.sa", "keywords": ["Saudi PIF", "Public Investment Fund", "PIF Saudi Arabia", "Yasir Al-Rumayyan", "Saudi investment", "Vision 2030 investment"]},
+      {"name": "Mubadala Investment Company", "website": "mubadala.com", "keywords": ["Mubadala", "Mubadala Capital", "Abu Dhabi investment"]},
+      {"name": "Abu Dhabi Investment Authority (ADIA)", "website": "adia.ae", "keywords": ["ADIA", "Abu Dhabi Investment Authority"]},
+      {"name": "GIC (Singapore)", "website": "gic.com.sg", "keywords": ["GIC", "GIC Singapore", "Singapore sovereign fund"]},
+      {"name": "Temasek Holdings", "website": "temasek.com.sg", "keywords": ["Temasek", "Temasek Holdings", "Singapore Temasek"]},
+      {"name": "NBIM / Norway Government Pension Fund", "website": "nbim.no", "keywords": ["NBIM", "Norway Government Pension Fund", "Norwegian sovereign fund", "Norges Bank Investment"]},
+      {"name": "Qatar Investment Authority (QIA)", "website": "qia.qa", "keywords": ["QIA", "Qatar Investment Authority", "Qatar sovereign fund"]},
+      {"name": "Kuwait Investment Authority (KIA)", "website": "kia.gov.kw", "keywords": ["KIA", "Kuwait Investment Authority"]},
+      {"name": "CPPIB (Canada Pension Plan)", "website": "cppinvestments.com", "keywords": ["CPPIB", "Canada Pension Plan", "CPP Investments"]},
+      {"name": "Khazanah Nasional (Malaysia)", "website": "khazanah.com.my", "keywords": ["Khazanah", "Malaysia sovereign fund"]}
+    ]
+  },
+
   "priority_sources": [
+    "axios.com",
     "bloomberg.com",
     "ft.com",
     "wsj.com",
-    "semafor.com"
+    "techcrunch.com",
+    "reuters.com",
+    "semafor.com",
+    "theinformation.com",
+    "ark-invest.com",
+    "arkinvest.com",
+    "explodingtopics.com",
+    "join1440.com",
+    "milkroad.com",
+    "theskimm.com",
+    "preqin.com",
+    "futureparty.com",
+    "substack.com",
+    "crunchbase.com",
+    "pitchbook.com",
+    "a16z.com",
+    "sequoiacap.com",
+    "gv.com",
+    "ycombinator.com"
   ],
 
   "priority_authors": [
-    "Author Name 1",
-    "Author Name 2"
+    "Cathie Wood",
+    "Ryan Broderick",
+    "Josh Constine",
+    "Eric Newcomer",
+    "Connie Loizos",
+    "Mike Butcher",
+    "Haje Kamps",
+    "Natasha Mascarenhas",
+    "Alex Wilhelm",
+    "Mary Ann Azevedo"
   ],
 
   "excluded_topics": [
-    "_note: Topics to explicitly de-prioritize or skip",
-    "celebrity news",
-    "sports"
+    "celebrity gossip",
+    "sports scores",
+    "reality TV",
+    "entertainment awards",
+    "tabloid news",
+    "weather forecasts"
   ]
 }
